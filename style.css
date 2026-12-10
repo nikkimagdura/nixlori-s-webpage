@@ -116,6 +116,34 @@ body {
     transition: opacity 0.8s ease, visibility 0.8s ease;
 }
 
+/* LIGHT MODE HERO IMAGES */
+
+body:not(.dark-mode) .hero-slide:nth-child(1) {
+    background-image: url("images/Hero1.png");
+}
+
+body:not(.dark-mode) .hero-slide:nth-child(2) {
+    background-image: url("images/Hero2.png");
+}
+
+body:not(.dark-mode) .hero-slide:nth-child(3) {
+    background-image: url("images/Hero3.png");
+}
+
+/* DARK MODE HERO IMAGES */
+
+body.dark-mode .hero-slide:nth-child(1) {
+    background-image: url("images/HeroDark1.png");
+}
+
+body.dark-mode .hero-slide:nth-child(2) {
+    background-image: url("images/HeroDark2.png");
+}
+
+body.dark-mode .hero-slide:nth-child(3) {
+    background-image: url("images/HeroDark3.png");
+}
+
 .hero-slide.active {
     opacity: 1;
     visibility: visible;
