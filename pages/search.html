@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nixlori's Page | Search</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+        <div class="header-left">
+            <button class="profile-button" aria-label="Profile">👤</button>
+            <button class="add-button" aria-label="Add account">+</button>
+        </div>
+
+        <nav class="navigation">
+            <a href="../index.html">Home</a>
+            <a href="search.html" class="active-link">Search</a>
+            <a href="comments.html">Comments</a>
+        </nav>
+
+        <div class="account-buttons">
+            <button type="button">Log in</button>
+            <button type="button" class="signup-button">Sign up</button>
+        </div>
+    </header>
+
+    <!-- MAIN DASHBOARD -->
+
+    <main class="dashboard">
+
+        <!-- HERO SLIDESHOW -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-slides">
+
+                <div class="hero-slide active"
+                    style="background-image: url('../images/Hero1.png');">
+
+                    <div class="hero-text">
+                        <p>WELCOME TO</p>
+                        <h1>Nixlori's Page</h1>
+                        <p>Discover more things about me~</p>
+                    </div>
+
+                </div>
+
+                <div class="hero-slide"
+                    style="background-image: url('../images/Hero2.png');">
+
+                    <div class="hero-text">
+                        <p>MY BELOVED</p>
+                        <h1>Tartaglia</h1>
+                        <p>
+                            He is the Eleventh of the Eleven Fatui Harbingers.
+                            Wherever he goes, danger follows, and Childe is always
+                            eager for a challenge, making him extremely dangerous
+                            despite being the youngest member.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="hero-slide"
+                    style="background-image: url('../images/Hero3.png');">
+
+                    <div class="hero-text">
+                        <p>Hello Welcome!</p>
+                        <h1>Nixlori's Page</h1>
+                        <p>Discover more things about me~</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CHARACTER CUTOUT WILL BE ADDED HERE LATER -->
+
+            <div class="hero-dots">
+                <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+                <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+                <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+            </div>
+
+        </section>
+
+        <!-- SEARCH SECTION -->
+
+        <section class="search-section" id="search">
+
+            <h2>Explore My Interests</h2>
+
+            <div class="search-bar">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for something..."
+                    aria-label="Search interests"
+                >
+
+                <button type="button" id="searchButton">Search</button>
+            </div>
+
+            <!-- CATEGORIES -->
+
+            <div class="categories">
+
+                <button class="category active" data-category="All">All</button>
+                <button class="category" data-category="Food">Food</button>
+                <button class="category" data-category="Music">Music</button>
+                <button class="category" data-category="Games">Games</button>
+                <button class="category" data-category="Game Music">Game Music</button>
+                <button class="category" data-category="Characters">Characters</button>
+                <button class="category" data-category="Hobbies">Hobbies</button>
+                <button class="category" data-category="Favorites">Favorites</button>
+                <button class="category" data-category="Random Facts">Random Facts</button>
+
+            </div>
+
+            <!-- SEARCH RESULTS -->
+
+            <div class="results-area" id="resultsArea" hidden>
+                <p id="resultCount"></p>
+                <div id="results" class="results"></div>
+            </div>
+
+        </section>
+
+        <!-- BOTTOM SECTIONS -->
+
+        <section class="bottom-sections">
+
+            <!-- SHOWCASE -->
+
+            <div class="bottom-card showcase-card">
+
+                <h3>Showcase</h3>
+
+                <div class="showcase-images">
+                    <img id="showcase1" src="" alt="Showcase image 1">
+                    <img id="showcase2" src="" alt="Showcase image 2">
+                </div>
+
+            </div>
+
+            <!-- RECENT SEARCHES -->
+
+            <div class="bottom-card recent-card">
+
+                <h3>Recent Searches</h3>
+
+                <div id="recentSearches">
+                    <p class="empty-message">No search history.</p>
+                </div>
+
+            </div>
+
+            <!-- SOCIAL LINKS -->
+
+            <div class="bottom-card socials-card">
+
+                <h3>Find Me</h3>
+
+                <div class="social-grid">
+                    <a href="#" target="_blank">YouTube</a>
+                    <a href="#" target="_blank">Discord</a>
+                    <a href="#" target="_blank">TikTok</a>
+                    <a href="#" target="_blank">X</a>
+                    <a href="#" target="_blank">Tumblr</a>
+                    <a href="#" target="_blank">Pinterest</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
